@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Berkshire+Swash&family=Dancing+Script:wght@400..700&family=Gravitas+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&display=swap');
+
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: none;
+}
+
+.red, .sec3 .red, small{
+    font-weight: bold;
+    background-color: #ff5757;
+    width: 330px;
+    height: 95px;
+    padding:  33px 87px;
+    border-radius: 6px;
+    color: white;
+    font-size: 24px;
+
+}
+
+.sec2 .white, .sec3 .white{
+    border: 2px solid #ff5757;
+    width: 330px;
+    height: 95px;
+}
+.sec2 .white{
+    border-radius: 50px;
+     font-weight: bold;
+     font-size: 24px;
+     color: #ff5757;
+     background-color: white;
+}
+
+.sec3{
+    background-color: rgba(128, 128, 128, 0.329);
+    width: 600px;
+    height: 95px;
+    display: flex;
+    padding: 33px 87px;
+    gap: 20px;
+}
+.sec3 .white{
+  font-weight: bold;
+    background-color: white;
+    width: 330px;
+    height: 95px;
+    border-radius: 6px;
+    color:  #ff5757;
+    font-size: 24px;
+    
+}
+button{
+    font-family: "Poppins", sans-serif;
+}
+.red1{
+
+    font-weight: bold;
+    background-color: #ff5757;
+    width: 330px;
+    height: 95px;
+    border-radius: 6px;
+    color: white;
+    font-size: 24px;
+}
+
+.sec4{
+    border: 2px solid #ff5757;
+    height: 200px;
+    width: 500px;
+    padding: 33px 87px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sec4 .p1{
+    color: rgba(128, 128, 128, 0.521)             ;
+}
+
+.p2{
+    font-size: 30px;
+}
+
+.sec4 .small{
+     font-size: 15px;
+   font-family: "Poppins", sans-serif;
+    padding: 10px 15px;
+    width: 180px;
+    height: 150px;
+    background-color: #ff5757;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold ;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    
+}
